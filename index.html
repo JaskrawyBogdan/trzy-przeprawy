@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#112821">
+  <title>Trzy przeprawy | Pobierz grę</title>
+  <meta name="description" content="Gildia Bobrów i Wolne Sójki walczą o Dolinę Szelestu. Obejrzyj zwiastun i pobierz najnowszą wersję gry na Windows lub Linux.">
+  <meta property="og:title" content="Trzy przeprawy">
+  <meta property="og:description" content="Zwiastun i gra do pobrania na Windows i Linux.">
+  <meta property="og:image" content="https://JaskrawyBogdan.github.io/trzy-przeprawy/poster.webp">
+  <link rel="icon" href="acorn.svg" type="image/svg+xml">
+  <link rel="preload" href="Alegreya.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <main aria-label="Trzy przeprawy">
+    <div class="frame">
+      <div class="film">
+        <a id="trailer" href="https://www.youtube.com/watch?v=CGuISaV9OXk" aria-label="Odtwórz zwiastun Trzech przepraw na YouTube">
+          <img src="poster.webp" alt="" width="1672" height="941" fetchpriority="high">
+          <h1><span>Trzy</span>przeprawy</h1>
+          <span class="play"><svg viewBox="0 0 42 46" aria-hidden="true"><path d="M7 3 Q7 1 10 2 L40 21 Q43 23 40 25 L10 44 Q7 46 7 43Z"/></svg></span>
+        </a>
+      </div>
+      <i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i>
+    </div>
+    <div class="download">
+      <div class="seal">
+        <a id="get" href="https://github.com/JaskrawyBogdan/trzy-przeprawy/releases/latest">
+          <svg class="arrow" viewBox="0 0 36 36" aria-hidden="true"><path d="M14 2h8v13h7L18 27 7 15h7Z"/><path d="M3 23h3l1 7h22l1-7h3v11H3Z"/></svg>
+          <span>Pobierz grę<small><span id="platform">Windows i Linux</span> <b>✦</b> 0.24.0-006</small></span>
+        </a>
+        <button type="button" aria-controls="systems" aria-expanded="false" aria-label="Wybierz system operacyjny" hidden>
+          <svg viewBox="0 0 24 16" aria-hidden="true"><path d="M1 1h5l6 6 6-6h5L12 14Z"/></svg>
+        </button>
+      </div>
+      <div id="systems" hidden>
+        <a data-os="Windows" href="https://github.com/JaskrawyBogdan/trzy-przeprawy/releases/latest/download/Trzy-przeprawy-Windows-x86_64.zip">Windows <span>x64 · ZIP</span></a>
+        <a data-os="Linux" href="https://github.com/JaskrawyBogdan/trzy-przeprawy/releases/latest/download/Trzy-przeprawy-Linux-x86_64.zip">Linux <span>x64 · ZIP</span></a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
