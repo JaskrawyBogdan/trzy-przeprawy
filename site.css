@@ -76,12 +76,12 @@ svg { fill: currentColor; display: block }
 #trailer img { object-fit: cover }
 #trailer h1 {
   position: absolute;
-  top: 12%;
+  top: 7%;
   left: 50%;
-  transform: translateX(-50%) rotate(-3deg);
+  transform: translateX(-50%);
   margin: 0;
   text-align: center;
-  font-size: 6.85cqw;
+  font-size: 6.4cqw;
   font-weight: 900;
   letter-spacing: -.055em;
   line-height: .96;
@@ -92,7 +92,8 @@ h1 span {
   align-items: center;
   gap: .25em;
   justify-content: center;
-  font-size: .79em;
+  color: #763d1a;
+  font-size: .5em;
   letter-spacing: -.035em;
 }
 h1 span::before, h1 span::after {
@@ -103,6 +104,7 @@ h1 span::before, h1 span::after {
   clip-path: polygon(0 50%,78% 24%,87% 0,100% 50%,87% 100%,78% 76%);
 }
 h1 span::after { transform: scaleX(-1) }
+h1 strong { display: block; color: #a73222; font-size: 1.28em; font-weight: inherit }
 .play {
   display: grid;
   place-items: center;
